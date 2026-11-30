@@ -1,0 +1,26 @@
+{
+  "name": "Motocar — warsztat samochodowy",
+  "short_name": "Motocar",
+  "description": "Zlecenia i kalendarz warsztatu",
+  "id": "./warsztat.html",
+  "start_url": "./warsztat.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#142433",
+  "theme_color": "#142433",
+  "lang": "pl",
+  "icons": [
+    {
+      "src": "./motocar-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./motocar-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
